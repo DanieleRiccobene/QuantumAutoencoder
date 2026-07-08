@@ -1,0 +1,11 @@
+# regenerable junk only (datasets, result figures and ONNX artifacts are kept)
+__pycache__/
+*.pyc
+*.log
+
+# dataset is downloaded per README, not committed
+datasets/*
+# EXCEPT the QSensor-4Q benchmark states: small (~4 MB), versioned, cited by the paper
+!datasets/qsensor4q/
+.DS_Store
+__MACOSX/

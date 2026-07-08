@@ -1,0 +1,13 @@
+system,N,enc_params,enc_flops,mse_mean,mse_std
+"classical (CNN enc, matched dec)",4,2828,59392,0.03107,0.00000
+"classical (CNN enc, matched dec)",8,4880,63488,0.01763,0.00000
+"hybrid (CNN enc, VQC dec)",4,2828,59392,0.03304,0.00000
+"hybrid (CNN enc, VQC dec)",8,4880,63488,0.01889,0.00000
+"AAE (FC enc, deep dec)",4,1028,2048,0.01672,0.00000
+"AAE (FC enc, deep dec)",8,2056,4096,0.01150,0.00000
+"CAAE (FC enc, conv dec)",4,1028,2048,0.01699,0.00000
+"CAAE (FC enc, conv dec)",8,2056,4096,0.01221,0.00000
+"hybrid (FC enc, VQC dec)",4,1028,2048,0.03916,0.00000
+"hybrid (FC enc, VQC dec)",8,2056,4096,0.02013,0.00000
+"hybrid (FC enc, deep+corr VQC)",4,1028,2048,0.01626,0.00000
+"hybrid (FC enc, deep+corr VQC)",8,2056,4096,0.01088,0.00000

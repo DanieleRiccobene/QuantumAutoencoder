@@ -1,0 +1,21 @@
+system,N,bits,mse_mean,mse_std
+"AAE (FC enc, deep dec)",2,1,0.01506,0.00029
+"AAE (FC enc, deep dec)",4,1,0.01380,0.00014
+"AAE (FC enc, deep dec)",6,1,0.01562,0.00166
+"AAE (FC enc, deep dec)",8,1,0.01397,0.00042
+"AAE (FC enc, deep dec)",10,1,0.01491,0.00156
+"CAAE (FC enc, conv dec)",2,1,0.01495,0.00046
+"CAAE (FC enc, conv dec)",4,1,0.01430,0.00059
+"CAAE (FC enc, conv dec)",6,1,0.01364,0.00119
+"CAAE (FC enc, conv dec)",8,1,0.01215,0.00053
+"CAAE (FC enc, conv dec)",10,1,0.01127,0.00046
+"hybrid (FC enc, VQC dec)",2,1,0.03194,0.00165
+"hybrid (FC enc, VQC dec)",4,1,0.01642,0.00061
+"hybrid (FC enc, VQC dec)",6,1,0.01664,0.00010
+"hybrid (FC enc, VQC dec)",8,1,0.01588,0.00004
+"hybrid (FC enc, VQC dec)",10,1,0.01567,0.00008
+"hybrid (FC enc, deep+corr VQC)",2,1,0.02089,0.00041
+"hybrid (FC enc, deep+corr VQC)",4,1,0.01623,0.00004
+"hybrid (FC enc, deep+corr VQC)",6,1,0.01554,0.00012
+"hybrid (FC enc, deep+corr VQC)",8,1,0.01564,0.00037
+"hybrid (FC enc, deep+corr VQC)",10,1,0.01561,0.00048
