@@ -1,0 +1,7 @@
+# Root-level workspace ignores. har/ and tfim/ carry their own .gitignore for
+# their own dataset/build artifacts (datasets/, __pycache__/, *.log, ...); this
+# file only covers what sits directly at the OurFramework/ level.
+.venv/
+__pycache__/
+*.pyc
+.DS_Store

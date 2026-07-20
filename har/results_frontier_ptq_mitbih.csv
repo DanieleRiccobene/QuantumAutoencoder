@@ -1,0 +1,8 @@
+payload_bits,winner,N,bits,mse,below_mean_floor
+4,fc_conv,4,1,0.19893,0
+8,fc_conv,4,2,0.01286,1
+12,fc_conv,4,3,0.00564,1
+16,fc_matched,4,4,0.00442,1
+24,fc_conv,8,3,0.00343,1
+32,fc_conv,8,4,0.00199,1
+64,cnn_deepfc,8,8,0.00155,1

@@ -1,0 +1,11 @@
+system,N,final_test_mse
+CAAE (conv),8,0.00690
+CAAE (conv),10,0.00668
+AAE (deep FC),8,0.02905
+AAE (deep FC),10,0.05600
+quantum (CNN enc.),8,0.01271
+quantum (CNN enc.),10,0.01152
+quantum (AAE enc.),8,0.01192
+quantum (AAE enc.),10,0.01180
+EEG-DCT (not rate-comparable),-,0.00082
+mean-floor,-,0.01562

@@ -1,0 +1,17 @@
+payload_bits,winner,N,bits,mse,below_mean_floor
+2,cnn_conv,2,1,0.09835,0
+4,fc_deepfc,2,2,0.01871,0
+6,fc_deepfc,2,3,0.01236,1
+8,fc_deepfc,2,4,0.01118,1
+10,fc_conv,10,1,0.10829,0
+12,fc_deepfc,4,3,0.01059,1
+16,fc_conv,4,4,0.00858,1
+18,fc_conv,6,3,0.00977,1
+20,fc_conv,10,2,0.01783,0
+24,fc_conv,6,4,0.00776,1
+30,fc_conv,10,3,0.00844,1
+32,fc_conv,8,4,0.00727,1
+40,fc_conv,10,4,0.00669,1
+48,fc_conv,6,8,0.00736,1
+64,fc_deepfc,8,8,0.00679,1
+80,cnn_deepfc,10,8,0.00630,1

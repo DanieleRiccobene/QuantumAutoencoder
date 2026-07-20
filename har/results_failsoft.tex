@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrr}
+\toprule
+system & FP & 2b forced & 1b forced & 2b QAT & 1b QAT \\
+\midrule
+shallow dec (FC enc) & 0.0083 & 0.0421 & 0.2762 & 0.0099 & 0.0106 \\
+shallow dec (CNN enc) & 0.0083 & 0.1063 & 0.5577 & 0.0099 & 0.0109 \\
+deep-FC dec (FC enc) & 0.0068 & 0.0209 & 0.1419 & 0.0082 & 0.0100 \\
+deep-FC dec (CNN enc) & 0.0069 & 0.0938 & 0.3901 & 0.0084 & 0.0101 \\
+conv dec (FC enc) & 0.0069 & 0.0187 & 0.1187 & 0.0082 & 0.0101 \\
+conv dec (CNN enc) & 0.0082 & 0.0316 & 0.1109 & 0.0096 & 0.0111 \\
+\midrule
+detect + mean fallback & \multicolumn{5}{c}{0.0156} \\
+\bottomrule
+\end{tabular}
